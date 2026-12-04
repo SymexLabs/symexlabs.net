@@ -1,0 +1,86 @@
+<!doctype html>
+<title>Symex Labs</title>
+<style>
+  body {
+    font: 14px system-ui;
+    margin: 2em;
+    max-width: 1200px
+  }
+
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 2em
+  }
+
+  td,
+  th {
+    border: 1px solid #ccc;
+    padding: 4px 8px;
+    text-align: left;
+    vertical-align: top
+  }
+
+  .viol {
+    color: #b00
+  }
+
+  .ok {
+    color: #070
+  }
+
+  form.inline {
+    display: inline
+  }
+
+  nav {
+    margin-bottom: 1.5em
+  }
+
+  nav a {
+    margin-right: 1.2em
+  }
+
+  label {
+    display: block;
+    margin: .6em 0
+  }
+
+  textarea {
+    width: 100%;
+    font: 12px ui-monospace, monospace
+  }
+
+  input[type=text],
+  input[type=url] {
+    width: 38em
+  }
+
+  fieldset {
+    margin: 1em 0
+  }
+
+  .err {
+    background: #fee;
+    border: 1px solid #b00;
+    padding: .6em
+  }
+
+  .note {
+    color: #555
+  }
+</style>
+<nav><b>Symex Labs</b> · <a href=/>Home</a> <a href=/disclosure>Disclosure</a></nav>
+<p>Independent security research and deterministic vulnerability verification.</p>
+<h2>Traffic Identification</h2>
+<p>All authorized outbound HTTP requests from our verification infrastructure carry the following header:</p>
+<pre>User-Agent: SymexLabs-SecurityResearch/1.0 (+https://symexlabs.net/disclosure)</pre>
+
+
+<h2>Immediate Traffic Halt / SOC Inquiries</h2>
+<p>If you observe unexpected traffic carrying our User-Agent or need testing paused immediately on an asset, email <a href="mailto:abuse@symexlabs.net">abuse@symexlabs.net</a> with the target hostname and timestamp.</p>
+<p>On-call will respond promptly and will halt traffic immediately (SLA 60m).</p>
+
+<footer>© 2026 Symex Labs</footer>
+</body>
+</html>
