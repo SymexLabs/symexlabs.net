@@ -1,95 +1,55 @@
 <!doctype html>
-<html>
-<title>Symex Labs</title>
-<style>
-  body {
-    font: 14px system-ui;
-    margin: 2em;
-    max-width: 1200px
-  }
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Symex Labs</title>
+  <meta name="description" content="Independent security research and deterministic vulnerability verification.">
+  <link rel="canonical" href="https://symexlabs.net/">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav>
+    <b>Symex Labs</b>
+    <a href="/" aria-current="page">Home</a>
+    <a href="/disclosure/">Disclosure</a>
+  </nav>
 
-  table {
-    border-collapse: collapse;
-    width: 100%;
-    margin-bottom: 2em
-  }
+  <main>
+    <h1>Symex Labs</h1>
+    <p>Independent security research and deterministic vulnerability verification.</p>
 
-  td,
-  th {
-    border: 1px solid #ccc;
-    padding: 4px 8px;
-    text-align: left;
-    vertical-align: top
-  }
+    <table>
+      <tr>
+        <th scope="row">Disclosure &amp; Traffic Policy</th>
+        <td><a href="/disclosure/">symexlabs.net/disclosure</a></td>
+      </tr>
+      <tr>
+        <th scope="row">Coordinated Disclosure</th>
+        <td><a href="mailto:security@symexlabs.net">security@symexlabs.net</a></td>
+      </tr>
+      <tr>
+        <th scope="row">SOC / Urgent Traffic</th>
+        <td><a href="mailto:abuse@symexlabs.net">abuse@symexlabs.net</a></td>
+      </tr>
+      <tr>
+        <th scope="row">PGP Key</th>
+        <td>
+          <a href="/pgp-key.txt">/pgp-key.txt</a><br>
+          <code>5F8F 1D14 068B B31F 4194 3FD4 EFB4 D39A C018 EB75</code>
+        </td>
+      </tr>
+      <tr>
+        <th scope="row">Security Metadata</th>
+        <td><a href="/.well-known/security.txt">/.well-known/security.txt</a></td>
+      </tr>
+      <tr>
+        <th scope="row">GitHub</th>
+        <td><a href="https://github.com/SymexLabs">github.com/SymexLabs</a></td>
+      </tr>
+    </table>
+  </main>
 
-  .viol {
-    color: #b00
-  }
-
-  .ok {
-    color: #070
-  }
-
-  form.inline {
-    display: inline
-  }
-
-  nav {
-    margin-bottom: 1.5em
-  }
-
-  nav a {
-    margin-right: 1.2em
-  }
-
-  label {
-    display: block;
-    margin: .6em 0
-  }
-
-  textarea {
-    width: 100%;
-    font: 12px ui-monospace, monospace
-  }
-
-  input[type=text],
-  input[type=url] {
-    width: 38em
-  }
-
-  fieldset {
-    margin: 1em 0
-  }
-
-  .err {
-    background: #fee;
-    border: 1px solid #b00;
-    padding: .6em
-  }
-
-  .note {
-    color: #555
-  }
-</style>
-<nav><b>Symex Labs</b> · <a href=/>Home</a> <a href=/disclosure>Disclosure</a></nav>
-<p>Independent security research and deterministic vulnerability verification.
-<table>
-  <tr>
-    <td>Disclosure & Traffic Policy
-    <td><a href=/disclosure>symexlabs.net/disclosure</a>
-  <tr>
-    <td>Coordinated Disclosure
-    <td><a href=mailto:security@symexlabs.net>security@symexlabs.net</a>
-  <tr>
-    <td>SOC / Urgent Traffic
-    <td><a href=mailto:abuse@symexlabs.net>abuse@symexlabs.net</a>
-  <tr>
-    <td>GitHub
-    <td><a href=https://github.com/SymexLabs>github.com/SymexLabs</a>
-  <tr>
-    <td>Security Metadata
-    <td><a href=/.well-known/security.txt>/.well-known/security.txt</a>
-</table>
-<footer>© 2026 Symex Labs</footer>
+  <footer>&copy; 2026 Symex Labs</footer>
 </body>
 </html>
