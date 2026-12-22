@@ -12,11 +12,15 @@ nav {
   border-bottom: 1px solid #ccc;
 }
 
-nav b,
 nav a {
   margin-right: 1.2em;
 }
 
+nav .brand {
+  font-weight: bold;
+}
+
+nav .brand,
 nav a[aria-current] {
   color: inherit;
   text-decoration: none;
