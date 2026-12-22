@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Disclosure &amp; Traffic Policy | Symex Labs</title>
-  <meta name="description" content="How to identify Symex Labs security research traffic and request an immediate halt.">
+  <meta name="description" content="How Symex Labs tests, identifies its traffic, and discloses vulnerabilities, and how to request a traffic halt.">
   <link rel="canonical" href="https://symexlabs.net/disclosure/">
   <link rel="stylesheet" href="/style.css">
 </head>
@@ -25,6 +25,37 @@
     <h2>Immediate Traffic Halt / SOC Inquiries</h2>
     <p>If you observe unexpected traffic carrying our User-Agent or need testing paused immediately on an asset, email <a href="mailto:abuse@symexlabs.net">abuse@symexlabs.net</a> with the target hostname and timestamp.</p>
     <p>On-call will respond promptly and will halt traffic immediately (SLA 60m).</p>
+
+    <h2>Testing Scope</h2>
+    <p>We test live systems only with the owner's permission, either given directly or through a published vulnerability disclosure or bug bounty program, and we stay within its scope. Other research is done on software and systems we run ourselves.</p>
+    <p>We do only what is needed to confirm a vulnerability. We do not run denial-of-service tests, use social engineering, or keep access to a system after verification.</p>
+
+    <h2>Coordinated Disclosure</h2>
+    <p>When we confirm a vulnerability, we report it privately to the affected vendor or operator, with the affected versions or assets, steps to reproduce, and our assessment of the impact.</p>
+    <table>
+      <tr>
+        <th scope="row">Day 0</th>
+        <td>We send the report. The disclosure period starts.</td>
+      </tr>
+      <tr>
+        <th scope="row">Day 14</th>
+        <td>If we have had no reply after repeated attempts, we may ask a coordinator such as CERT/CC for help.</td>
+      </tr>
+      <tr>
+        <th scope="row">Day 90</th>
+        <td>We may publish our findings, whether or not a fix is available.</td>
+      </tr>
+    </table>
+    <p>We may publish earlier if a fix is released, the vendor agrees, or the vulnerability is already public or being exploited. We will consider an extension if a fix is in progress and the vendor gives us a target date. We tell the vendor before we publish.</p>
+    <p>If a program we test under has its own disclosure terms, those terms apply instead.</p>
+    <p>We never make payment a condition of reporting a vulnerability or of delaying publication.</p>
+
+    <h2>Data Handling</h2>
+    <p>We avoid accessing personal or confidential data. If we come across it, we stop, tell the owner, and keep only the minimum needed to document the finding. We delete it once the issue is resolved, and we do not publish it.</p>
+
+    <h2>Contact</h2>
+    <p>For questions about a report, or to report a vulnerability in our own systems, email <a href="mailto:security@symexlabs.net">security@symexlabs.net</a>. Encrypt sensitive details with our <a href="/pgp-key.txt">PGP key</a>:</p>
+    <pre>5F8F 1D14 068B B31F 4194 3FD4 EFB4 D39A C018 EB75</pre>
   </main>
 
   <footer>&copy; 2026 Symex Labs</footer>
